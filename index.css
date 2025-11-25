@@ -1,0 +1,61 @@
+span>marquee>p{
+    font-size: 30px;
+}
+#keybeord{
+    border: 6px solid green;
+    display: grid;
+    grid-template-rows: (5,1fr);
+    grid-template-columns: (15,1fr);
+    gap: 20px;
+    padding: 10PX;
+    
+}
+div{
+    font-weight: bolder;
+    font-size: 20px;
+    border-radius: 5px;
+
+}
+#keybeord>#firstline{
+    display: grid;
+    grid-template-rows: (1fr);
+    grid-template-columns: (15,1fr);
+    gap: 20px;
+}
+#keybeord>#secondline{ 
+    display: grid;
+    grid-template-rows: (1fr);
+    grid-template-columns: (15,1fr);
+    gap: 20px;
+}
+#keybeord>#thirdline{
+    display: grid;
+    grid-template-rows: (1fr);
+    grid-template-columns: (14,1fr);
+    gap: 20px;
+}
+#keybeord>#fourthline{
+    display: grid;
+    grid-template-rows: (1fr);
+    grid-template-columns: (14,1fr);
+    gap: 20px;
+}
+#keybeord>#fifthline{
+
+    display: grid;
+    grid-template-rows: (1fr);
+    grid-template-columns: (13,1fr);
+    gap: 20px;
+}
+input{
+    height: 50px;
+    width: 500px;
+    font-size: 30px;
+    text-align: center;
+}
+#input{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
